@@ -17,7 +17,7 @@ one press. Files it cannot read are named, not skipped. It changes nothing.
 | **Blender catalogue** | `FBX Scale Report` — search for it in Blender's *Get Extensions*, once the listing is approved |
 | **Source** | this repository, GPL-3.0-or-later |
 | **Studio** | [quiettoolsstudio.com](https://quiettoolsstudio.com/) |
-| **Problems** | [issues](https://github.com/MVitalii177A/fbxscale/issues) · itwins19@gmail.com |
+| **Problems** | [issues](https://github.com/MVitalii177A/fbxscale/issues) · support@quiettoolsstudio.com |
 
 ## Answers to the questions this tool exists for
 

@@ -117,7 +117,7 @@ https://mvitalii177a.github.io/fbxscale/
 | Страница (Support URL) | https://mvitalii177a.github.io/fbxscale/ |
 | Архив для скачивания | `…/dist/fbxscale-0.1.0.zip` — работает без каталога |
 | Трекер проблем | https://github.com/MVitalii177A/fbxscale/issues |
-| Почта | `itwins19@gmail.com` — на странице, крупно |
+| Почта | `support@quiettoolsstudio.com` — на странице, крупно |
 
 GPL требует, чтобы исходники были доступны — теперь они опубликованы, и это
 закрывает требование лицензии, а не только поле формы.
